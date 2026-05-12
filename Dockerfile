@@ -10,7 +10,7 @@ RUN apt-get update && \
     apt-get install -y --no-install-recommends netcat && \
     rm -rf /var/lib/apt/lists/*
 
-COPY poetry.lock pyproject.toml ./
+COPY pyproject.toml ./
 
 COPY pyproject.toml ./
 

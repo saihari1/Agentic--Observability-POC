@@ -1,0 +1,6 @@
+requests==2.32.3
+langgraph==0.2.60
+langchain==0.3.12
+langchain-community==0.3.12
+ollama==0.4.5
+python-dotenv==1.0.1
