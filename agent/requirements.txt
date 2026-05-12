@@ -1,4 +1,4 @@
-requests==2.32.3
+requests==2.32.5
 langgraph==0.2.60
 langchain==0.3.12
 langchain-community==0.3.12
